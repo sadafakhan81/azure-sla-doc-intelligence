@@ -18,6 +18,10 @@ Azure Cosmos DB,Microsoft Azure Cosmos DB for PostgreSQL High Availability Node,
 Azure SQL Database,General Purpose Business Critical Premium or Hyperscale tiers configured for Zone Redundant Deployments,99.995,99.995,10,99,25,95,100,monthly billing period,60,2026-12-01,90
 Azure DNS,DNS Zones deployed in a Microsoft Azure subscription,100,100,10,99.99,25,99.5,100,monthly billing period,60,2026-12-01,50
 API Management Services,Consumption Basic Standard and Premium Tier deployments scaled within a single region,99.95,99.95,10,99,25,,,monthly billing period,60,2026-12-01,22
+App Service,Apps deployed across two or more Availability Zones in the same region,99.99,99.99,10,99,25,95,100,monthly billing period,60,2026-12-01,24
+Key Vault,Key Vaults deployed in a Microsoft Azure subscription,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,63
+Azure Firewall,Azure Firewall Service deployed within two or more Availability Zones in the same region,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,57
+Azure Front Door and Azure Front Door (classic),HTTP GET test file retrieval across at least five geographically diverse agents,99.99,99.99,10,99.9,25,,,monthly billing period,60,2026-12-01,58
 
 
 
