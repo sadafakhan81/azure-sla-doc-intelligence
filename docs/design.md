@@ -11,19 +11,12 @@ We define separate reliability targets for our default fast path (`gpt-4o-mini`)
 
 
 | SLI | Definition | Default Path (`gpt-4o-mini`) SLO | Frontier Fallback (`gpt-4o`) SLO | Alert Trigger |
-
 | :--- | :--- | :--- | :--- | :--- |
-
 | **Pipeline Availability** | % of extraction requests returning valid HTTP 200 + parsed Pydantic JSON | `>= 99.5%` | `>= 99.9%` | Burn rate > 2x over 1h |
-
 | **Tail Latency (p95)** | 95th percentile end-to-end extraction latency per service section | `<= 4.0s` (measured: `3.46s`) | `<= 3.0s` (measured: `2.01s`) | p95 > SLO for 15 min |
-
 | **Critical Field Precision** | Exact numeric match on `uptime_commitment_percent` \& `credit_tier_1_below` | `>= 85.0%` (escalate if lower) | `>= 95.0%` (measured: `96.4%` overall) | Precision < 94% on canary eval |
-
 | **Schema Validity** | % of responses strictly conforming to `SlaCommitment` Pydantic schema | `100.0%` | `100.0%` | Any schema validation failure |
-
 | **Correct Abstention Rate** | % of absent fields (`null` in ground truth) where model returns `null` | `>= 98.0%` (measured: `100%`, `38/38`) | `>= 99.0%` (measured: `100%`, `38/38`) | Any hallucinated non-null value |
-
 | **Unit Cost Efficiency** | API cost per correctly extracted field | `<= $0.00005` (`$0.000042`) | `<= $0.00075` (`$0.000670`) | > 20% token surge per doc |
 
 
