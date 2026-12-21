@@ -2,5 +2,11 @@ service_name,configuration_condition,uptime_commitment_percent,credit_tier_1_bel
 Foundry Models,API calls to a model endpoint in a Microsoft Foundry Resource,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,80
 Foundry Observability,API calls to an endpoint in a Microsoft Foundry Resource,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,81
 Foundry Agent Service,API calls to an endpoint in a Microsoft Foundry Resource,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,80
+Foundry Content Safety,authenticated API requests for a given Foundry Content Safety API,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,80
+Azure AI Gateway SLA and boundaries,deployments scaled within a single region,99.95,99.95,10,99,25,,,monthly billing period,60,2026-12-01,34
+Azure AI Search,Dedicated Pricing Model with 2 or more replicas for queries and 3 or more for updates,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,34
+Azure AI Services,authenticated API requests for a given Foundry Tools API,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,35
+Azure Machine Learning,Machine Learning Real Time Scoring,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,68
+
 
 
