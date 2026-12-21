@@ -1,0 +1,655 @@
+[
+  {
+    "service": "Foundry Models",
+    "seconds": 2.88,
+    "input_tokens": 1119,
+    "output_tokens": 94,
+    "extraction": {
+      "service_name": "Foundry Models",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [
+        "The Developer tier of the Foundry Models service is not covered by this SLA."
+      ],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Foundry Observability",
+    "seconds": 1.64,
+    "input_tokens": 651,
+    "output_tokens": 88,
+    "extraction": {
+      "service_name": "Foundry Observability",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [
+        "Job completion of long-running jobs are excluded."
+      ],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Foundry Agent Service",
+    "seconds": 1.71,
+    "input_tokens": 643,
+    "output_tokens": 79,
+    "extraction": {
+      "service_name": "Foundry Agent Service",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Foundry Content Safety",
+    "seconds": 1.96,
+    "input_tokens": 679,
+    "output_tokens": 79,
+    "extraction": {
+      "service_name": "Foundry Content Safety",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure AI Gateway SLA and boundaries",
+    "seconds": 2.18,
+    "input_tokens": 920,
+    "output_tokens": 76,
+    "extraction": {
+      "service_name": "Azure AI Gateway",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.0,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure AI Search",
+    "seconds": 1.69,
+    "input_tokens": 1094,
+    "output_tokens": 78,
+    "extraction": {
+      "service_name": "Azure AI Search",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure AI Services",
+    "seconds": 1.72,
+    "input_tokens": 675,
+    "output_tokens": 78,
+    "extraction": {
+      "service_name": "Azure AI Services",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Machine Learning",
+    "seconds": 3.53,
+    "input_tokens": 835,
+    "output_tokens": 78,
+    "extraction": {
+      "service_name": "Azure Machine Learning",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Bot Service",
+    "seconds": 2.64,
+    "input_tokens": 749,
+    "output_tokens": 78,
+    "extraction": {
+      "service_name": "Azure Bot Service",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Health Bot",
+    "seconds": 3.17,
+    "input_tokens": 754,
+    "output_tokens": 78,
+    "extraction": {
+      "service_name": "Health Bot",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Microsoft Dragon Copilot",
+    "seconds": 1.86,
+    "input_tokens": 1022,
+    "output_tokens": 81,
+    "extraction": {
+      "service_name": "Microsoft Dragon Copilot",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 5.0
+        },
+        {
+          "uptime_below_percent": 98.5,
+          "credit_percent": 10.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Microsoft Copilot Studio",
+    "seconds": 1.3,
+    "input_tokens": 562,
+    "output_tokens": 66,
+    "extraction": {
+      "service_name": "Microsoft Copilot Studio",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure AI Translator",
+    "seconds": 1.64,
+    "input_tokens": 567,
+    "output_tokens": 91,
+    "extraction": {
+      "service_name": "Azure AI Translator",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 50.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Kubernetes Service (AKS)",
+    "seconds": 1.92,
+    "input_tokens": 1020,
+    "output_tokens": 96,
+    "extraction": {
+      "service_name": "Azure Kubernetes Service (AKS)",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.95,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Virtual Machines",
+    "seconds": 1.66,
+    "input_tokens": 1834,
+    "output_tokens": 90,
+    "extraction": {
+      "service_name": "Virtual Machines",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.95,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Cosmos DB",
+    "seconds": 2.27,
+    "input_tokens": 3334,
+    "output_tokens": 116,
+    "extraction": {
+      "service_name": "Azure Cosmos DB",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.0,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.99,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure SQL Database",
+    "seconds": 2.57,
+    "input_tokens": 1867,
+    "output_tokens": 141,
+    "extraction": {
+      "service_name": "Azure SQL Database",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.995,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.995,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure DNS",
+    "seconds": 2.08,
+    "input_tokens": 705,
+    "output_tokens": 92,
+    "extraction": {
+      "service_name": "Azure DNS",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.5,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 100.0,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.99,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 99.5,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "API Management Services",
+    "seconds": 1.35,
+    "input_tokens": 745,
+    "output_tokens": 76,
+    "extraction": {
+      "service_name": "API Management Services",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.0,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "App Service",
+    "seconds": 3.64,
+    "input_tokens": 1159,
+    "output_tokens": 95,
+    "extraction": {
+      "service_name": "App Service",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.95,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": "2024-09-01"
+    }
+  },
+  {
+    "service": "Key Vault",
+    "seconds": 1.44,
+    "input_tokens": 677,
+    "output_tokens": 75,
+    "extraction": {
+      "service_name": "Key Vault",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.0,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.99,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Firewall",
+    "seconds": 1.4,
+    "input_tokens": 895,
+    "output_tokens": 77,
+    "extraction": {
+      "service_name": "Azure Firewall",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.99,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.99,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Front Door and Azure Front Door (classic)",
+    "seconds": 1.56,
+    "input_tokens": 785,
+    "output_tokens": 87,
+    "extraction": {
+      "service_name": "Azure Front Door and Azure Front Door (classic)",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.99,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Storage Accounts",
+    "seconds": 1.72,
+    "input_tokens": 2400,
+    "output_tokens": 77,
+    "extraction": {
+      "service_name": "Storage Accounts",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.9,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.9,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  },
+  {
+    "service": "Azure Container Apps",
+    "seconds": 1.66,
+    "input_tokens": 708,
+    "output_tokens": 91,
+    "extraction": {
+      "service_name": "Azure Container Apps",
+      "configuration_condition": null,
+      "uptime_commitment_percent": 99.95,
+      "credit_tiers": [
+        {
+          "uptime_below_percent": 99.95,
+          "credit_percent": 10.0
+        },
+        {
+          "uptime_below_percent": 99.0,
+          "credit_percent": 25.0
+        },
+        {
+          "uptime_below_percent": 95.0,
+          "credit_percent": 100.0
+        }
+      ],
+      "measurement_period": null,
+      "claim_window_days": null,
+      "exclusions": [],
+      "edition_date": null
+    }
+  }
+]
