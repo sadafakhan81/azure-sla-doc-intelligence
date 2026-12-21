@@ -22,7 +22,8 @@ App Service,Apps deployed across two or more Availability Zones in the same regi
 Key Vault,Key Vaults deployed in a Microsoft Azure subscription,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,63
 Azure Firewall,Azure Firewall Service deployed within two or more Availability Zones in the same region,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,57
 Azure Front Door and Azure Front Door (classic),HTTP GET test file retrieval across at least five geographically diverse agents,99.99,99.99,10,99.9,25,,,monthly billing period,60,2026-12-01,58
-
+Storage Accounts,RA-GRS and RA-GZRS read requests for Hot and Transaction Optimized Access Tiers,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,93
+Azure Container Apps,Apps deployed in a Microsoft Azure subscription,99.95,99.95,10,99,25,95,100,monthly billing period,60,2026-12-01,37
 
 
 
