@@ -228,3 +228,4 @@ data/raw/*.pdf
 data/raw/*.docx
 docs/interview-notes.md
 
+results/*.duckdb
