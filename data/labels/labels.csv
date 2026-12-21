@@ -12,6 +12,14 @@ Health Bot,Azure Health Bot Premium Channels,99.9,99.9,10,99,25,,,monthly billin
 Microsoft Dragon Copilot,Ambient Speech and Front-End Speech,99.9,99.9,5,98.5,10,,,monthly billing period,60,2026-12-01,107
 Microsoft Copilot Studio,Message Requests,99.9,99.9,10,,,,,monthly billing period,60,2026-12-01,109
 Azure AI Translator,Translation operations,99.9,99.9,25,99,50,95,100,monthly billing period,60,2026-12-01,111
+Azure Kubernetes Service (AKS),AKS Clusters that have Availability Zones enabled in the region,99.95,99.95,10,99,25,95,100,monthly billing period,60,2026-12-01,64
+Virtual Machines,Virtual Machines deployed across two or more Availability Zones in the same region,99.99,99.99,10,99,25,95,100,monthly billing period,60,2026-12-01,99
+Azure Cosmos DB,Microsoft Azure Cosmos DB for PostgreSQL High Availability Node,99.99,99.99,10,99,25,,,monthly billing period,60,2026-12-01,38
+Azure SQL Database,General Purpose Business Critical Premium or Hyperscale tiers configured for Zone Redundant Deployments,99.995,99.995,10,99,25,95,100,monthly billing period,60,2026-12-01,90
+Azure DNS,DNS Zones deployed in a Microsoft Azure subscription,100,100,10,99.99,25,99.5,100,monthly billing period,60,2026-12-01,50
+API Management Services,Consumption Basic Standard and Premium Tier deployments scaled within a single region,99.95,99.95,10,99,25,,,monthly billing period,60,2026-12-01,22
+
+
 
 
 
