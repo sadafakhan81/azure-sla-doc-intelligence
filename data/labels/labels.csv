@@ -7,6 +7,13 @@ Azure AI Gateway SLA and boundaries,deployments scaled within a single region,99
 Azure AI Search,Dedicated Pricing Model with 2 or more replicas for queries and 3 or more for updates,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,34
 Azure AI Services,authenticated API requests for a given Foundry Tools API,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,35
 Azure Machine Learning,Machine Learning Real Time Scoring,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,68
+Azure Bot Service,Azure Bot Service Premium Channels,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,29
+Health Bot,Azure Health Bot Premium Channels,99.9,99.9,10,99,25,,,monthly billing period,60,2026-12-01,60
+Microsoft Dragon Copilot,Ambient Speech and Front-End Speech,99.9,99.9,5,98.5,10,,,monthly billing period,60,2026-12-01,107
+Microsoft Copilot Studio,Message Requests,99.9,99.9,10,,,,,monthly billing period,60,2026-12-01,109
+Azure AI Translator,Translation operations,99.9,99.9,25,99,50,95,100,monthly billing period,60,2026-12-01,111
+
+
 
 
 
