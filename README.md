@@ -2,6 +2,8 @@
 
 A production-style document intelligence pipeline that parses Microsoft's public monthly **Service Level Agreements (SLA) for Online Services**, extracts structured uptime commitments and service credit tiers using Pydantic schemas, benchmarks small vs. frontier LLMs on precision/recall/latency/cost, and enforces **SLI/SLO-driven model routing and error budgets**.
 
+> **Video Walkthrough:** [Watch the 7-minute architecture & benchmark walkthrough on YouTube](https://youtu.be/WZNnf3ZtAXo)
+
 ![Benchmark Comparison](results/chart.png)
 
 ---
